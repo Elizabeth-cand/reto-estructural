@@ -1,0 +1,17 @@
+RETO ESTRUCTURAL — EDICIÓN WEB PÚBLICA
+8 retos · 6 minutos · 5 parejas · anfitrión independiente
+
+PUBLICACIÓN SIN INSTALAR PYTHON NI GO EN TU COMPUTADORA
+1. Descomprime el ZIP. No subas solamente el ZIP ni el index.html.
+2. En https://github.com/new crea un repositorio PRIVADO (ej. reto-estructural).
+3. Usa «Add file > Upload files» (o «uploading an existing file») y arrastra todos los archivos y la carpeta assets del ZIP descomprimido. Guarda los cambios con «Commit changes». Comprueba que assets/ contenga las imágenes y los SVG. No es necesario publicar el código en GitHub.
+4. En https://dashboard.render.com/ crea una cuenta o entra. Conecta tu GitHub. Selecciona New > Web Service y escoge el repositorio anterior; o New > Blueprint para usar render.yaml automáticamente.
+5. Para configuración manual: Language/Runtime Go; Branch main; Build Command: go build -tags netgo -ldflags '-s -w' -o app . ; Start Command: ./app ; Instance type Free; Health Check Path /healthz. No configures PORT: Render lo proporciona. Crea el servicio.
+6. Cuando Render indique que está Live, copia la URL HTTPS que aparece en el panel. Esa es la dirección pública real. Compártela con los estudiantes. El repositorio privado no impide el acceso a la web desplegada.
+7. Abre la web antes de la clase, crea una sala, comparte su código y espera a que ingresen de 2 a 10 participantes (número par). Inicia la carrera. Usa modo transmisión o Abrir tablero para proyectarla. Los alumnos solo necesitan navegador e internet, sin cuenta de Render, GitHub ni instalaciones.
+
+LIMITACIONES: El alojamiento gratuito puede suspenderse por inactividad y perder las salas guardadas en memoria tras reinicios. Crea una sala nueva en cada clase; el servicio puede tardar en activarse después de estar inactivo. Usa apodos, no datos personales. No se almacenan resultados de manera permanente. Antes de subir las imágenes de Broto a una web pública, verifica que tienes autorización para compartirlas. El despliegue no se ha efectuado desde este chat.
+
+Documentación oficial:
+https://render.com/docs/deploy-go-nethttp
+https://render.com/docs/free
